@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Skincare Picks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#" class="logo">🌿 My Skincare Picks</a>
+      <nav class="nav">
+        <a href="#picks">おすすめ</a>
+        <a href="#products">商品一覧</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="nav-ig">Instagram</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- おすすめPick -->
+    <section id="picks" class="section picks-section">
+      <div class="container">
+        <h2 class="section-title">✨ 今週のおすすめPick</h2>
+        <div class="picks-grid" id="picks-grid"></div>
+      </div>
+    </section>
+
+    <!-- 検索・絞り込み -->
+    <section id="products" class="section">
+      <div class="container">
+        <h2 class="section-title">商品一覧</h2>
+
+        <div class="search-area">
+          <input type="text" id="search-input" class="search-input" placeholder="🔍 商品名・成分などで検索">
+        </div>
+
+        <div class="filter-area">
+          <div class="filter-group">
+            <span class="filter-label">カテゴリー</span>
+            <div class="filter-buttons" id="category-filters"></div>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">肌悩み</span>
+            <div class="filter-buttons" id="concern-filters"></div>
+          </div>
+        </div>
+
+        <p class="result-count" id="result-count"></p>
+        <div class="products-grid" id="products-grid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 商品詳細モーダル -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal">
+      <button class="modal-close" id="modal-close" aria-label="閉じる">✕</button>
+      <div class="modal-content" id="modal-content"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© 2026 My Skincare Picks ｜ 掲載リンクはアフィリエイトリンクを含みます</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
